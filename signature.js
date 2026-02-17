@@ -45,7 +45,7 @@ export function getSignatureParams(body, method, url) {
   const urlObj = new URL(url);
   const path = `${urlObj.pathname}${urlObj.search}`;
   const requestTarget = `${method.toLowerCase()} ${path}`;
-  const hostParam = urlObj.hostname;
+  const hostParam = urlObj.host;
 
   const date = new Date();
   const dateParam = date.toUTCString();
